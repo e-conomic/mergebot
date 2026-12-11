@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "@babel/core": "8.1.5",
-    "@babel/preset-env": "8.0.7",
+    "@babel/preset-env": "8.1.5",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "^8.46.2",
