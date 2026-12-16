@@ -57,7 +57,7 @@
     "jest": "30.5.2",
     "lint-staged": "17.7.0",
     "neostandard": "^0.14.1",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3"
   },
